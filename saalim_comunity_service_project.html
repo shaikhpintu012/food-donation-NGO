@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Volunteer Recruitment | NGO Food Donation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    z-index:1000;
+}
+
+.logo{
+    font-weight:700;
+    font-size:20px;
+    color:#2e7d32;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ff6f00;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1593113630400-ea4288922497');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    margin-bottom:25px;
+}
+
+.btn{
+    padding:10px 25px;
+    background:linear-gradient(45deg,#2e7d32,#ff6f00);
+    color:white;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* SECTIONS */
+.section{
+    padding:100px 50px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:30px;
+    color:#2e7d32;
+}
+
+.light{
+    background:white;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* FORM */
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+form input, form select{
+    margin-bottom:12px;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+#successMessage{
+    color:green;
+    margin-top:10px;
+    font-weight:600;
+}
+
+.counter-box{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:600;
+    color:#ff6f00;
+}
+
+.download-btn{
+    margin-top:15px;
+    background:#2e7d32;
+}
+
+/* CONTACT */
+.contact-info{
+    line-height:1.8;
+}
+
+/* FOOTER */
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+    nav ul{
+        flex-direction:column;
+        margin-top:10px;
+    }
+    nav ul li{
+        margin:10px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍲 Food Donation NGO</div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#objectives">Objectives</a></li>
+            <li><a href="#register">Volunteer</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div>
+        <h1>Be the Reason Someone Smiles Today</h1>
+        <p>Join us in fighting hunger and supporting food donation drives.</p>
+        <a href="#register" class="btn">Become a Volunteer</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About the Project</h2>
+    <p>
+        NGOs play an important role in food donation and hunger relief activities.
+        However, many NGOs face difficulties in recruiting volunteers due to lack of
+        proper communication and management systems.
+    </p>
+    <br>
+    <p>
+        This website provides a digital platform for volunteer registration,
+        improving coordination and increasing community participation in food donation programs.
+    </p>
+</section>
+
+<!-- OBJECTIVES -->
+<section id="objectives" class="section light">
+    <h2>Objectives</h2>
+    <div class="cards">
+        <div class="card">Understand importance of volunteers in food donation</div>
+        <div class="card">Design website-based volunteer registration system</div>
+        <div class="card">Help NGOs manage and communicate effectively</div>
+        <div class="card">Promote community participation</div>
+    </div>
+</section>
+
+<!-- VOLUNTEER REGISTRATION -->
+<section id="register" class="section">
+    <h2>Volunteer Registration</h2>
+
+    <form id="volunteerForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+        <input type="text" id="address" placeholder="Address" required>
+
+        <select id="availability" required>
+            <option value="">Select Availability</option>
+            <option>Weekdays</option>
+            <option>Weekends</option>
+        </select>
+
+        <select id="skills" required>
+            <option value="">Select Skills</option>
+            <option>Cooking</option>
+            <option>Distribution</option>
+            <option>Management</option>
+            <option>Other</option>
+        </select>
+
+        <button type="submit" class="btn">Submit</button>
+        <p id="successMessage"></p>
+    </form>
+
+    <div class="counter-box">
+        Total Registered Volunteers: <span id="count">0</span>
+    </div>
+
+    <button onclick="downloadData()" class="btn download-btn">
+        Download Registration File
+    </button>
+</section>
+
+<!-- ACTIVITIES -->
+<section id="activities" class="section light">
+    <h2>Food Donation Activities</h2>
+    <div class="cards">
+        <div class="card">Food Distribution Drives</div>
+        <div class="card">Meal Preparation Programs</div>
+        <div class="card">Community Awareness Campaigns</div>
+        <div class="card">Fundraising Events</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+        <p>Email: info@foodngo.org</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Address: Mumbai, Maharashtra, India</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Volunteer Recruitment Website | Community Services Project</p>
+    <p>Name: Saalim Shaikh | Roll No: 38090 | Class: SYBSc Computer Science</p>
+</footer>
+
+<script>
+let volunteers = JSON.parse(localStorage.getItem("volunteers")) || [];
+updateCount();
+
+document.getElementById("volunteerForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let volunteer = {
+        name: name.value,
+        email: email.value,
+        phone: phone.value,
+        address: address.value,
+        availability: availability.value,
+        skills: skills.value
+    };
+
+    volunteers.push(volunteer);
+    localStorage.setItem("volunteers", JSON.stringify(volunteers));
+
+    document.getElementById("successMessage").innerText =
+    "Registration Successful!";
+
+    document.getElementById("volunteerForm").reset();
+    updateCount();
+});
+
+function updateCount(){
+    document.getElementById("count").innerText = volunteers.length;
+}
+
+function downloadData(){
+    if(volunteers.length === 0){
+        alert("No registrations available!");
+        return;
+    }
+
+    let csv = "Name,Email,Phone,Address,Availability,Skills\n";
+    volunteers.forEach(v=>{
+        csv += `${v.name},${v.email},${v.phone},${v.address},${v.availability},${v.skills}\n`;
+    });
+
+    let blob = new Blob([csv], {type:"text/csv"});
+    let link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "Volunteer_Registrations.csv";
+    link.click();
+}
+</script>
+
+</body>
+</html>
